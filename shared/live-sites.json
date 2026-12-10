@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-17T16:57:55Z",
-  "count": 35,
+  "generated_at": "2026-12-10T22:50:52Z",
+  "count": 36,
   "categories": [
     {
       "name": "Data science",
@@ -158,6 +158,14 @@
           "name": "exchange_rate",
           "title": "Exchange Rate",
           "url": "https://k1monfared.com/exchange_rate/",
+          "description": "",
+          "category": "Apps and tools",
+          "image": null
+        },
+        {
+          "name": "garmin_apps",
+          "title": "Garmin Apps",
+          "url": "https://k1monfared.com/garmin_apps/",
           "description": "",
           "category": "Apps and tools",
           "image": null
