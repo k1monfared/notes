@@ -11,7 +11,7 @@
 	<script type="text/javascript" src="/js/nav-loader.js"></script>
 	<style>
 		/* One card centred, its neighbours peeking in from the sides. */
-		.deck { --card: min(340px, 72vw, max(230px, calc((100vh - 410px) * 0.703))); }
+		.deck { --card: min(340px, 72vw, max(230px, calc((100vh - 460px) * 0.703))); }
 		.deck-track {
 			display: flex; gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory;
 			padding: 14px calc(50% - var(--card) / 2); scrollbar-width: none;
@@ -41,6 +41,7 @@
 			70% { transform: perspective(1200px) rotateY(-8deg); }
 		}
 		.flip:focus:not(:focus-visible) { outline: none; }
+		.deck-credit { color: var(--text-secondary); margin: 0.5rem 0 0; }
 		.deck-hint { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin: 4px 0 8px; }
 		.deck-nav { display: flex; justify-content: center; align-items: center; gap: 18px; }
 		.deck-nav button {
@@ -78,6 +79,7 @@
 		<main class="main-content">
 			<section class="content-card">
 				<h2>Disaster management training game visual design</h2>
+				<p class="deck-credit">This is a sample of the card design and all the content of these cards belongs to Dr. J.L. Timmings MB BCh BaO FRCPC FACEM.</p>
 				<div class="deck">
 					<div class="deck-track">
 						<button type="button" class="flip" aria-label="Card 1 of 7, click to see the other side">
