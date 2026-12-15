@@ -61,7 +61,7 @@ extra_sites:
   - title: Disaster management training game visual design
     url: https://k1monfared.com/notes/freelance/disaster-training/
     category: Freelance
-    description: Patient cards for a disaster response training exercise.
+    description: Card design for a disaster response training exercise.
     image: shared/live-sites/disaster-training.webp
 
 # Display names, where the one derived from the repo name is wrong.

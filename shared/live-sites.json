@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:04:03Z",
+  "generated_at": "2026-12-15T01:15:54Z",
   "count": 31,
   "categories": [
     {
@@ -283,7 +283,7 @@
       "sites": [
         {
           "name": "Disaster management training game visual design",
-          "description": "Patient cards for a disaster response training exercise.",
+          "description": "Card design for a disaster response training exercise.",
           "image": "shared/live-sites/disaster-training.webp",
           "invert_in_light": false,
           "title": "Disaster management training game visual design",
