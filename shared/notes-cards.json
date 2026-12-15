@@ -1,0 +1,83 @@
+{
+  "cards": [
+    {
+      "title": "Blog",
+      "url": "blog/",
+      "image": "shared/notes-cards/blog.webp",
+      "description": "Longer posts on math, work, music and whatever else needs writing down."
+    },
+    {
+      "title": "Photoblog",
+      "url": "/photoblog/",
+      "image": "shared/notes-cards/photoblog.webp",
+      "description": "Photos, newest first."
+    },
+    {
+      "title": "News Reader",
+      "url": "/news_reader/",
+      "image": "shared/notes-cards/news_reader.webp",
+      "description": "A daily bilingual news brief, published by an automated pipeline."
+    },
+    {
+      "title": "Movies",
+      "url": "movies/",
+      "image": "shared/notes-cards/movies.webp",
+      "description": "Films I have watched, with ratings, and a list of what is next."
+    },
+    {
+      "title": "Books",
+      "url": "books/",
+      "image": "shared/notes-cards/books.webp",
+      "description": "Books I have read, sorted by how much I recommend them."
+    },
+    {
+      "title": "Podcasts",
+      "url": "podcasts/",
+      "image": "shared/notes-cards/podcasts.webp",
+      "description": "Shows worth listening to, and why."
+    },
+    {
+      "title": "People",
+      "url": "people/",
+      "image": "shared/notes-cards/people.webp",
+      "description": "People whose work I follow."
+    },
+    {
+      "title": "Places",
+      "url": "places/",
+      "image": "shared/notes-cards/places.webp",
+      "description": "Places in nature and in cities."
+    },
+    {
+      "title": "Products",
+      "url": "products/",
+      "image": "shared/notes-cards/products.webp",
+      "description": "Things I use and can vouch for."
+    },
+    {
+      "title": "Shopping",
+      "url": "shopping/",
+      "image": "shared/notes-cards/shopping.webp",
+      "description": "Shops I like to buy from."
+    },
+    {
+      "title": "Literature",
+      "url": "/literature/",
+      "image": "shared/live-sites/literature.webp",
+      "description": "Poets and their books, in Farsi and English."
+    },
+    {
+      "title": "Marginalia",
+      "url": "/marginalia/",
+      "image": "shared/live-sites/marginalia.webp",
+      "description": "Ideas from books, organized so you can reach for them in the moment.",
+      "invert_in_light": true
+    },
+    {
+      "title": "Statistics",
+      "url": "/statistics/",
+      "image": "shared/live-sites/statistics.webp",
+      "description": "Notebooks exploring probability, random processes and causal inference."
+    }
+  ]
+}

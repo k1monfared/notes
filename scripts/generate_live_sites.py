@@ -34,12 +34,15 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "shared" / "live-sites.json"
 CATEGORIES_FILE = ROOT / "live-sites-categories.yml"
 IMAGES_DIR = ROOT / "shared" / "live-sites"
+# Keys in the categories file that are settings, not categories.
+SETTINGS_KEYS = {"images", "titles", "descriptions", "invert_in_light", "hidden", "extra_sites"}
 IMAGE_EXTS = (".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif")
 
 # Repos that have Pages enabled but should not be listed (docs-only renders,
 # shared libraries, meta repos). Add names here to hide a site.
 BLOCKLIST = {
     "site_kit",
+    "garmin_apps",  # only a "Metronome has moved" notice for now
 }
 
 # Words rendered uppercase in the prettified title.
@@ -105,7 +108,7 @@ def title_for(name):
 
 
 def load_categories():
-    """Return (ordered category names, repo -> category, image overrides)."""
+    """Return (ordered category names, repo -> category, config dict)."""
     if not CATEGORIES_FILE.exists():
         return [], {}, {}
     config = yaml.safe_load(CATEGORIES_FILE.read_text(encoding="utf-8")) or {}
@@ -113,14 +116,13 @@ def load_categories():
     names = []
     repo_to_cat = {}
     for key, repos in config.items():
-        if key == "images":
+        if key in SETTINGS_KEYS:
             continue
         names.append(key)
         for repo in repos or []:
             repo_to_cat.setdefault(repo, key)
 
-    images = config.get("images") or {}
-    return names, repo_to_cat, images
+    return names, repo_to_cat, config
 
 
 def find_image(name, overrides):
@@ -137,7 +139,11 @@ def find_image(name, overrides):
 def main():
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     repos = list_repos(token)
-    cat_names, repo_to_cat, image_overrides = load_categories()
+    cat_names, repo_to_cat, config = load_categories()
+    image_overrides = config.get("images") or {}
+    titles = config.get("titles") or {}
+    descriptions = config.get("descriptions") or {}
+    invert = set(config.get("invert_in_light") or [])
 
     sites = []
     for repo in repos:
@@ -146,7 +152,7 @@ def main():
             continue
         if not repo.get("has_pages"):
             continue
-        if name in BLOCKLIST:
+        if name in BLOCKLIST or name in (config.get("hidden") or []):
             continue
 
         url = site_url(name)
@@ -156,11 +162,21 @@ def main():
 
         sites.append({
             "name": name,
-            "title": title_for(name),
+            "title": titles.get(name) or title_for(name),
             "url": url,
-            "description": repo.get("description") or "",
+            "description": descriptions.get(name) or repo.get("description") or "",
             "category": repo_to_cat.get(name, OTHER),
             "image": find_image(name, image_overrides),
+            "invert_in_light": name in invert,
+        })
+
+    for extra in config.get("extra_sites") or []:
+        sites.append({
+            "name": extra["title"],
+            "description": "",
+            "image": None,
+            "invert_in_light": False,
+            **extra,
         })
 
     sites.sort(key=lambda s: s["title"].lower())

@@ -27,28 +27,103 @@ Data science:
   - user_topic_interest_manager
   - variance_reduction_methods
 
-Apps and tools:
-  - digestif
-  - exchange_rate
-  - garmin_apps
+Mobile apps:
   - gas_tracker
   - imgedt
+  - metronome
+  - pitcher
+
+Web apps and tools:
+  - large_dog_breeds
+  - digestif
+  - exchange_rate
   - license_explorer
   - map_design
   - mortgage_rate_tracker
   - news_reader
-  - pitcher
   - triathlon-training-plan
 
-Information:
+Freelance:
+  - masoud
+
+# Live sites left out of the lists: already a card in shared/notes-cards.json,
+# or not worth listing.
+hidden:
   - k1monfared.github.io
-  - large_dog_breeds
   - literature
   - marginalia
-  - masoud
   - notes
   - photoblog
   - statistics
+
+# Cards for pages that are not repos of their own.
+extra_sites:
+  - title: Disaster management training game visual design
+    url: https://k1monfared.com/notes/freelance/disaster-training/
+    category: Freelance
+    description: Patient cards for a disaster response training exercise.
+    image: shared/live-sites/disaster-training.webp
+
+# Display names, where the one derived from the repo name is wrong.
+titles:
+  masoud: Manzouri Immigration
+  imgedt: ImgEdt
+
+# One or two lines shown on the website's notes page. A repo without an entry
+# here falls back to its GitHub description.
+descriptions:
+  ad_attribution: "Bayesian counterfactual attribution measuring the true lift of an ad campaign on streaming."
+  artist_journey: "A synthetic A&R dashboard ranking artists by momentum, reach and breakthrough likelihood."
+  cohort_audience_recommender: "Privacy preserving audience recommender that targets campaign spend without modeling individuals."
+  content_quality_evaluation_llm: "Four low cost LLM judges benchmarked against a human panel on scoring writing quality."
+  data_acquisition_simulation: "Simulation first framework for deciding whether a data purchase pays off."
+  investment_strategy_analysis: "Backtests of investment strategies on US stocks and ETFs, with confidence intervals."
+  llm-params-performance: "How benchmark scores, speed and price move with the parameter count of LLMs."
+  LTV: "A JAX neural network estimating 24 month subscriber lifetime value."
+  music_market_shifts: "Interrupted time series showing that pandemic streaming did not shrink, it relocated."
+  novelty_effect_analysis: "Detects novelty and primacy bias in A/B tests and returns debiased lift estimates."
+  outlier_handling_methods: "Picks the outlier handling method for each A/B metric, validated on ground truth."
+  persian_music_abstraction: "Visualizing the modal structure of Persian classical music."
+  seasonal_extrapolation: "Turns a one week experiment into a seasonality aware annual impact estimate."
+  star_rating_regression_analysis: "How star rating drives review completion and length, adjusted for confounders."
+  states_during_regime_change: "Scores and compares how 40 countries fared through major political transitions."
+  user_topic_interest_manager: "A Bayesian model of each user's topic interests that beats recent activity feeds."
+  variance_reduction_methods: "Scores variance reduction methods on equal footing and recommends one per metric."
+  digestif: "Turns any text into a fully cited idea graph, as an outline and an interactive viewer."
+  exchange_rate: "Free market USD and CAD rates against the Iranian rial, dated and sourced."
+  gas_tracker: "Android app for fuel use and cost of one car, with on device photo reading."
+  imgedt: "Photo editor and gallery for Android with full undo history. No ads, no tracking."
+  license_explorer: "Software and media licenses compared, with every claim linked to the license text."
+  map_design: "Make wall art world maps and topographic contour maps in the browser."
+  metronome: "A free metronome for Android phones and most Garmin watches: beep, vibration or light."
+  mortgage_rate_tracker: "The Bank of Canada policy rate and the prime rate, rebuilt daily."
+  news_reader: "A daily bilingual news brief from a hands off LLM pipeline."
+  pitcher: "Change the key of any song and keep the tempo. Free, offline, open source."
+  triathlon-training-plan: "A 16 week Olympic triathlon plan with calendar export and PDF download."
+  large_dog_breeds: "A reference for 75 large dog breeds with a service dog suitability score."
+  masoud: "Website of an immigration consultancy."
+
+# Banners stored dark on purpose: inverted when the website is in light mode.
+invert_in_light:
+  - ad_attribution
+  - artist_journey
+  - cohort_audience_recommender
+  - content_quality_evaluation_llm
+  - data_acquisition_simulation
+  - license_explorer
+  - LTV
+  - marginalia
+  - mortgage_rate_tracker
+  - music_market_shifts
+  - news_reader
+  - novelty_effect_analysis
+  - outlier_handling_methods
+  - pitcher
+  - seasonal_extrapolation
+  - star_rating_regression_analysis
+  - states_during_regime_change
+  - user_topic_interest_manager
+  - variance_reduction_methods
 
 # Optional thumbnail overrides. Uncomment and edit as needed.
 # images:

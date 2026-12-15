@@ -7,6 +7,7 @@ on:
       - 'index.html'
       - 'blog/**'
       - 'shared/**'
+      - 'freelance/**'
       - 'movies/**'
       - 'books/**'
       - 'people/**'
@@ -113,6 +114,7 @@ jobs:
           cp index.html _deploy/index.html
           cp -r blog/_site/* _deploy/blog/
           cp -r shared _deploy/shared
+          cp -r freelance _deploy/freelance
           cp *.log _deploy/
           cp -r blog-writer _deploy/blog-writer
           cp -r movie-writer _deploy/movie-writer

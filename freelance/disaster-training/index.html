@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<script src="/site_kit/js/theme.js"></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" type="text/css" href="/css/mainCSS.css" />
+	<link rel="stylesheet" type="text/css" href="/css/otherStyles.css" />
+	<title>Disaster management training game visual design</title>
+	<script type="text/javascript" src="/js/nav-loader.js"></script>
+	<style>
+		/* One card centred, its neighbours peeking in from the sides. */
+		.deck { --card: min(340px, 72vw, max(230px, calc((100vh - 410px) * 0.703))); }
+		.deck-track {
+			display: flex; gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory;
+			padding: 14px calc(50% - var(--card) / 2); scrollbar-width: none;
+		}
+		.deck-track::-webkit-scrollbar { display: none; }
+		.flip {
+			flex: 0 0 var(--card); aspect-ratio: 680 / 967; scroll-snap-align: center;
+			background: none; border: 0; cursor: pointer; perspective: 1200px;
+			opacity: 0.4; transition: opacity 0.25s ease;
+		}
+		.flip:hover, .flip:focus, .flip:active { background: none; box-shadow: none; transform: none; }
+		.flip.current { opacity: 1; }
+		.flip-inner {
+			display: block; position: relative; width: 100%; height: 100%;
+			transform-style: preserve-3d; transition: transform 0.55s ease;
+		}
+		.flip img {
+			position: absolute; inset: 0; width: 100%; height: 100%; display: block;
+			border-radius: 5.8% / 4.1%; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+		}
+		.flip img.back { transform: rotateY(180deg); }
+		.flip.turned .flip-inner { transform: rotateY(180deg); }
+		/* On hover the card swings once, showing that it turns, then lies flat to be read. */
+		.flip.current:hover, .flip.current:focus-visible { animation: peek 0.9s ease; }
+		@keyframes peek {
+			35% { transform: perspective(1200px) rotateY(28deg); }
+			70% { transform: perspective(1200px) rotateY(-8deg); }
+		}
+		.flip:focus:not(:focus-visible) { outline: none; }
+		.deck-hint { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin: 4px 0 8px; }
+		.deck-nav { display: flex; justify-content: center; align-items: center; gap: 18px; }
+		.deck-nav button {
+			width: 46px; height: 46px; padding: 0; border-radius: 50%; cursor: pointer;
+			display: inline-flex; align-items: center; justify-content: center;
+			background: var(--bg-secondary); border: 1px solid var(--border-color); color: var(--text-primary);
+			transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+		}
+		.deck-nav button:hover:not(:disabled) {
+			border-color: var(--link-default); background: var(--bg-button-hover); color: var(--link-default);
+		}
+		.deck-nav button:disabled { opacity: 0.3; cursor: default; }
+		.deck-count { min-width: 4em; text-align: center; color: var(--text-muted); font-size: 0.9rem; }
+		@media (prefers-reduced-motion: reduce) {
+			.flip-inner, .flip { transition: none; }
+			.flip.current:hover, .flip.current:focus-visible { animation: none; }
+		}
+	</style>
+	<script>
+		window.addEventListener('navigationLoaded', function () {
+			document.getElementById('small_menu').innerHTML = '<a class="sub-active" href="/notes.html#freelance">freelance</a>';
+		});
+	</script>
+</head>
+
+<body>
+	<div class="bg-gradient"></div>
+
+	<header class="site-header"></header>
+
+	<div id="stick-here"></div>
+	<div id="nav-container"></div>
+
+	<div class="container">
+		<main class="main-content">
+			<section class="content-card">
+				<h2>Disaster management training game visual design</h2>
+				<div class="deck">
+					<div class="deck-track">
+						<button type="button" class="flip" aria-label="Card 1 of 7, click to see the other side">
+							<span class="flip-inner">
+								<img class="front" src="card-1-front.webp" width="680" height="967" alt="Sample patient card 1, front">
+								<img class="back" src="card-1-back.webp" width="680" height="967" alt="Sample patient card 1, back" aria-hidden="true">
+							</span>
+						</button>
+						<button type="button" class="flip" aria-label="Card 2 of 7, click to see the other side">
+							<span class="flip-inner">
+								<img class="front" src="card-2-front.webp" width="680" height="967" alt="Sample patient card 2, front">
+								<img class="back" src="card-2-back.webp" width="680" height="967" alt="Sample patient card 2, back" aria-hidden="true">
+							</span>
+						</button>
+						<button type="button" class="flip" aria-label="Card 3 of 7, click to see the other side">
+							<span class="flip-inner">
+								<img class="front" src="card-3-front.webp" width="680" height="967" alt="Sample patient card 3, front">
+								<img class="back" src="card-3-back.webp" width="680" height="967" alt="Sample patient card 3, back" aria-hidden="true">
+							</span>
+						</button>
+						<button type="button" class="flip" aria-label="Card 4 of 7, click to see the other side">
+							<span class="flip-inner">
+								<img class="front" src="card-4-front.webp" width="680" height="967" alt="Sample patient card 4, front">
+								<img class="back" src="card-4-back.webp" width="680" height="967" alt="Sample patient card 4, back" aria-hidden="true">
+							</span>
+						</button>
+						<button type="button" class="flip" aria-label="Card 5 of 7, click to see the other side">
+							<span class="flip-inner">
+								<img class="front" src="card-5-front.webp" width="680" height="967" alt="Sample patient card 5, front">
+								<img class="back" src="card-5-back.webp" width="680" height="967" alt="Sample patient card 5, back" aria-hidden="true">
+							</span>
+						</button>
+						<button type="button" class="flip" aria-label="Card 6 of 7, click to see the other side">
+							<span class="flip-inner">
+								<img class="front" src="card-6-front.webp" width="680" height="967" alt="Sample patient card 6, front">
+								<img class="back" src="card-6-back.webp" width="680" height="967" alt="Sample patient card 6, back" aria-hidden="true">
+							</span>
+						</button>
+						<button type="button" class="flip" aria-label="Card 7 of 7, click to see the other side">
+							<span class="flip-inner">
+								<img class="front" src="card-7-front.webp" width="680" height="967" alt="Sample patient card 7, front">
+								<img class="back" src="card-7-back.webp" width="680" height="967" alt="Sample patient card 7, back" aria-hidden="true">
+							</span>
+						</button>
+					</div>
+					<p class="deck-hint">Click to see the other side</p>
+					<div class="deck-nav">
+						<button type="button" class="deck-prev" aria-label="Previous card"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+						<span class="deck-count" aria-live="polite">1 / 7</span>
+						<button type="button" class="deck-next" aria-label="Next card"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div id="footer-container"></div>
+		</footer>
+	</div>
+
+	<script>
+		(function () {
+			var track = document.querySelector('.deck-track');
+			var cards = Array.prototype.slice.call(track.querySelectorAll('.flip'));
+			var prev = document.querySelector('.deck-prev');
+			var next = document.querySelector('.deck-next');
+			var count = document.querySelector('.deck-count');
+			var current = 0;
+
+			// Distance from a card's centre to the centre of the track.
+			function offset(card) {
+				var c = card.getBoundingClientRect(), t = track.getBoundingClientRect();
+				return (c.left + c.width / 2) - (t.left + t.width / 2);
+			}
+
+			function setCurrent(i) {
+				current = i;
+				cards.forEach(function (card, n) { card.classList.toggle('current', n === i); });
+				count.textContent = (i + 1) + ' / ' + cards.length;
+				prev.disabled = i === 0;
+				next.disabled = i === cards.length - 1;
+			}
+
+			function go(i) {
+				i = Math.max(0, Math.min(cards.length - 1, i));
+				track.scrollBy({ left: offset(cards[i]), behavior: 'smooth' });
+				setCurrent(i);
+			}
+
+			// After a swipe or scroll settles, the card nearest the middle is current.
+			var settle;
+			track.addEventListener('scroll', function () {
+				clearTimeout(settle);
+				settle = setTimeout(function () {
+					var best = 0;
+					cards.forEach(function (card, n) {
+						if (Math.abs(offset(card)) < Math.abs(offset(cards[best]))) best = n;
+					});
+					setCurrent(best);
+				}, 120);
+			}, { passive: true });
+
+			// A neighbour slides into place, the card in the middle turns over.
+			cards.forEach(function (card, i) {
+				card.addEventListener('click', function () {
+					if (i !== current) { go(i); return; }
+					var turned = card.classList.toggle('turned');
+					card.querySelector('.front').setAttribute('aria-hidden', turned);
+					card.querySelector('.back').setAttribute('aria-hidden', !turned);
+				});
+			});
+
+			prev.addEventListener('click', function () { go(current - 1); });
+			next.addEventListener('click', function () { go(current + 1); });
+			document.addEventListener('keydown', function (e) {
+				if (e.key === 'ArrowLeft') go(current - 1);
+				if (e.key === 'ArrowRight') go(current + 1);
+			});
+
+			setCurrent(0);
+		})();
+	</script>
+</body>
+
+</html>

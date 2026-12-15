@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:50:52Z",
-  "count": 36,
+  "generated_at": "2026-12-15T01:04:03Z",
+  "count": 31,
   "categories": [
     {
       "name": "Data science",
@@ -9,299 +9,295 @@
           "name": "ad_attribution",
           "title": "Ad Attribution",
           "url": "https://k1monfared.com/ad_attribution/",
-          "description": "",
+          "description": "Bayesian counterfactual attribution measuring the true lift of an ad campaign on streaming.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/ad_attribution.webp",
+          "invert_in_light": true
         },
         {
           "name": "artist_journey",
           "title": "Artist Journey",
           "url": "https://k1monfared.com/artist_journey/",
-          "description": "",
+          "description": "A synthetic A&R dashboard ranking artists by momentum, reach and breakthrough likelihood.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/artist_journey.webp",
+          "invert_in_light": true
         },
         {
           "name": "cohort_audience_recommender",
           "title": "Cohort Audience Recommender",
           "url": "https://k1monfared.com/cohort_audience_recommender/",
-          "description": "",
+          "description": "Privacy preserving audience recommender that targets campaign spend without modeling individuals.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/cohort_audience_recommender.webp",
+          "invert_in_light": true
         },
         {
           "name": "content_quality_evaluation_llm",
           "title": "Content Quality Evaluation LLM",
           "url": "https://k1monfared.com/content_quality_evaluation_llm/",
-          "description": "",
+          "description": "Four low cost LLM judges benchmarked against a human panel on scoring writing quality.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/content_quality_evaluation_llm.webp",
+          "invert_in_light": true
         },
         {
           "name": "data_acquisition_simulation",
           "title": "Data Acquisition Simulation",
           "url": "https://k1monfared.com/data_acquisition_simulation/",
-          "description": "",
+          "description": "Simulation first framework for deciding whether a data purchase pays off.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/data_acquisition_simulation.webp",
+          "invert_in_light": true
         },
         {
           "name": "investment_strategy_analysis",
           "title": "Investment Strategy Analysis",
           "url": "https://k1monfared.com/investment_strategy_analysis/",
-          "description": "Define investment strategies, backtest across US stocks/ETFs with confidence intervals, and publish an auto-growing static dashboard",
+          "description": "Backtests of investment strategies on US stocks and ETFs, with confidence intervals.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/investment_strategy_analysis.webp",
+          "invert_in_light": false
         },
         {
           "name": "llm-params-performance",
           "title": "LLM Params Performance",
           "url": "https://k1monfared.com/llm-params-performance/",
-          "description": "",
+          "description": "How benchmark scores, speed and price move with the parameter count of LLMs.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/llm-params-performance.webp",
+          "invert_in_light": false
         },
         {
           "name": "LTV",
           "title": "LTV",
           "url": "https://k1monfared.com/LTV/",
-          "description": "",
+          "description": "A JAX neural network estimating 24 month subscriber lifetime value.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/LTV.webp",
+          "invert_in_light": true
         },
         {
           "name": "music_market_shifts",
           "title": "Music Market Shifts",
           "url": "https://k1monfared.com/music_market_shifts/",
-          "description": "",
+          "description": "Interrupted time series showing that pandemic streaming did not shrink, it relocated.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/music_market_shifts.webp",
+          "invert_in_light": true
         },
         {
           "name": "novelty_effect_analysis",
           "title": "Novelty Effect Analysis",
           "url": "https://k1monfared.com/novelty_effect_analysis/",
-          "description": "",
+          "description": "Detects novelty and primacy bias in A/B tests and returns debiased lift estimates.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/novelty_effect_analysis.webp",
+          "invert_in_light": true
         },
         {
           "name": "outlier_handling_methods",
           "title": "Outlier Handling Methods",
           "url": "https://k1monfared.com/outlier_handling_methods/",
-          "description": "",
+          "description": "Picks the outlier handling method for each A/B metric, validated on ground truth.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/outlier_handling_methods.webp",
+          "invert_in_light": true
         },
         {
           "name": "persian_music_abstraction",
           "title": "Persian Music Abstraction",
           "url": "https://k1monfared.com/persian_music_abstraction/",
-          "description": "",
+          "description": "Visualizing the modal structure of Persian classical music.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/persian_music_abstraction.webp",
+          "invert_in_light": false
         },
         {
           "name": "seasonal_extrapolation",
           "title": "Seasonal Extrapolation",
           "url": "https://k1monfared.com/seasonal_extrapolation/",
-          "description": "",
+          "description": "Turns a one week experiment into a seasonality aware annual impact estimate.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/seasonal_extrapolation.webp",
+          "invert_in_light": true
         },
         {
           "name": "star_rating_regression_analysis",
           "title": "Star Rating Regression Analysis",
           "url": "https://k1monfared.com/star_rating_regression_analysis/",
-          "description": "",
+          "description": "How star rating drives review completion and length, adjusted for confounders.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/star_rating_regression_analysis.webp",
+          "invert_in_light": true
         },
         {
           "name": "states_during_regime_change",
           "title": "States During Regime Change",
           "url": "https://k1monfared.com/states_during_regime_change/",
-          "description": "",
+          "description": "Scores and compares how 40 countries fared through major political transitions.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/states_during_regime_change.webp",
+          "invert_in_light": true
         },
         {
           "name": "user_topic_interest_manager",
           "title": "User Topic Interest Manager",
           "url": "https://k1monfared.com/user_topic_interest_manager/",
-          "description": "",
+          "description": "A Bayesian model of each user's topic interests that beats recent activity feeds.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/user_topic_interest_manager.webp",
+          "invert_in_light": true
         },
         {
           "name": "variance_reduction_methods",
           "title": "Variance Reduction Methods",
           "url": "https://k1monfared.com/variance_reduction_methods/",
-          "description": "",
+          "description": "Scores variance reduction methods on equal footing and recommends one per metric.",
           "category": "Data science",
-          "image": null
+          "image": "shared/live-sites/variance_reduction_methods.webp",
+          "invert_in_light": true
         }
       ]
     },
     {
-      "name": "Apps and tools",
+      "name": "Mobile apps",
       "sites": [
-        {
-          "name": "digestif",
-          "title": "Digestif",
-          "url": "https://k1monfared.com/digestif/",
-          "description": "Turn any text into a rooted, fully cited idea graph: a loglog outline and an interactive viewer, with the extraction driven through the agent CLI you already use",
-          "category": "Apps and tools",
-          "image": null
-        },
-        {
-          "name": "exchange_rate",
-          "title": "Exchange Rate",
-          "url": "https://k1monfared.com/exchange_rate/",
-          "description": "",
-          "category": "Apps and tools",
-          "image": null
-        },
-        {
-          "name": "garmin_apps",
-          "title": "Garmin Apps",
-          "url": "https://k1monfared.com/garmin_apps/",
-          "description": "",
-          "category": "Apps and tools",
-          "image": null
-        },
         {
           "name": "gas_tracker",
           "title": "Gas Tracker",
           "url": "https://k1monfared.com/gas_tracker/",
-          "description": "",
-          "category": "Apps and tools",
-          "image": null
+          "description": "Android app for fuel use and cost of one car, with on device photo reading.",
+          "category": "Mobile apps",
+          "image": "shared/live-sites/gas_tracker.webp",
+          "invert_in_light": false
         },
         {
           "name": "imgedt",
-          "title": "Imgedt",
+          "title": "ImgEdt",
           "url": "https://k1monfared.com/imgedt/",
-          "description": "",
-          "category": "Apps and tools",
-          "image": null
+          "description": "Photo editor and gallery for Android with full undo history. No ads, no tracking.",
+          "category": "Mobile apps",
+          "image": "shared/live-sites/imgedt.webp",
+          "invert_in_light": false
         },
         {
-          "name": "license_explorer",
-          "title": "License Explorer",
-          "url": "https://k1monfared.com/license_explorer/",
-          "description": "",
-          "category": "Apps and tools",
-          "image": null
-        },
-        {
-          "name": "map_design",
-          "title": "Map Design",
-          "url": "https://k1monfared.com/map_design/",
-          "description": "",
-          "category": "Apps and tools",
-          "image": null
-        },
-        {
-          "name": "mortgage_rate_tracker",
-          "title": "Mortgage Rate Tracker",
-          "url": "https://k1monfared.com/mortgage_rate_tracker/",
-          "description": "",
-          "category": "Apps and tools",
-          "image": null
-        },
-        {
-          "name": "news_reader",
-          "title": "News Reader",
-          "url": "https://k1monfared.com/news_reader/",
-          "description": "",
-          "category": "Apps and tools",
-          "image": null
+          "name": "metronome",
+          "title": "Metronome",
+          "url": "https://k1monfared.com/metronome/",
+          "description": "A free metronome for Android phones and most Garmin watches: beep, vibration or light.",
+          "category": "Mobile apps",
+          "image": "shared/live-sites/metronome.webp",
+          "invert_in_light": false
         },
         {
           "name": "pitcher",
           "title": "Pitcher",
           "url": "https://k1monfared.com/pitcher/",
-          "description": "",
-          "category": "Apps and tools",
-          "image": null
+          "description": "Change the key of any song and keep the tempo. Free, offline, open source.",
+          "category": "Mobile apps",
+          "image": "shared/live-sites/pitcher.webp",
+          "invert_in_light": true
+        }
+      ]
+    },
+    {
+      "name": "Web apps and tools",
+      "sites": [
+        {
+          "name": "digestif",
+          "title": "Digestif",
+          "url": "https://k1monfared.com/digestif/",
+          "description": "Turns any text into a fully cited idea graph, as an outline and an interactive viewer.",
+          "category": "Web apps and tools",
+          "image": "shared/live-sites/digestif.webp",
+          "invert_in_light": false
+        },
+        {
+          "name": "exchange_rate",
+          "title": "Exchange Rate",
+          "url": "https://k1monfared.com/exchange_rate/",
+          "description": "Free market USD and CAD rates against the Iranian rial, dated and sourced.",
+          "category": "Web apps and tools",
+          "image": "shared/live-sites/exchange_rate.webp",
+          "invert_in_light": false
+        },
+        {
+          "name": "large_dog_breeds",
+          "title": "Large Dog Breeds",
+          "url": "https://k1monfared.com/large_dog_breeds/",
+          "description": "A reference for 75 large dog breeds with a service dog suitability score.",
+          "category": "Web apps and tools",
+          "image": "shared/live-sites/large_dog_breeds.webp",
+          "invert_in_light": false
+        },
+        {
+          "name": "license_explorer",
+          "title": "License Explorer",
+          "url": "https://k1monfared.com/license_explorer/",
+          "description": "Software and media licenses compared, with every claim linked to the license text.",
+          "category": "Web apps and tools",
+          "image": "shared/live-sites/license_explorer.webp",
+          "invert_in_light": true
+        },
+        {
+          "name": "map_design",
+          "title": "Map Design",
+          "url": "https://k1monfared.com/map_design/",
+          "description": "Make wall art world maps and topographic contour maps in the browser.",
+          "category": "Web apps and tools",
+          "image": "shared/live-sites/map_design.webp",
+          "invert_in_light": false
+        },
+        {
+          "name": "mortgage_rate_tracker",
+          "title": "Mortgage Rate Tracker",
+          "url": "https://k1monfared.com/mortgage_rate_tracker/",
+          "description": "The Bank of Canada policy rate and the prime rate, rebuilt daily.",
+          "category": "Web apps and tools",
+          "image": "shared/live-sites/mortgage_rate_tracker.webp",
+          "invert_in_light": true
+        },
+        {
+          "name": "news_reader",
+          "title": "News Reader",
+          "url": "https://k1monfared.com/news_reader/",
+          "description": "A daily bilingual news brief from a hands off LLM pipeline.",
+          "category": "Web apps and tools",
+          "image": "shared/live-sites/news_reader.webp",
+          "invert_in_light": true
         },
         {
           "name": "triathlon-training-plan",
           "title": "Triathlon Training Plan",
           "url": "https://k1monfared.com/triathlon-training-plan/",
-          "description": "Interactive 16-week Olympic triathlon training plan with calendar export and PDF download",
-          "category": "Apps and tools",
-          "image": null
+          "description": "A 16 week Olympic triathlon plan with calendar export and PDF download.",
+          "category": "Web apps and tools",
+          "image": "shared/live-sites/triathlon-training-plan.webp",
+          "invert_in_light": false
         }
       ]
     },
     {
-      "name": "Information",
+      "name": "Freelance",
       "sites": [
         {
-          "name": "large_dog_breeds",
-          "title": "Large Dog Breeds",
-          "url": "https://k1monfared.com/large_dog_breeds/",
-          "description": "",
-          "category": "Information",
-          "image": null
-        },
-        {
-          "name": "literature",
-          "title": "Literature",
-          "url": "https://k1monfared.com/literature/",
-          "description": "Bilingual (Farsi/English) literature site: poets and their books. Git-backed static site generated from text.md sources.",
-          "category": "Information",
-          "image": null
-        },
-        {
-          "name": "marginalia",
-          "title": "Marginalia",
-          "url": "https://k1monfared.com/marginalia/",
-          "description": "",
-          "category": "Information",
-          "image": null
+          "name": "Disaster management training game visual design",
+          "description": "Patient cards for a disaster response training exercise.",
+          "image": "shared/live-sites/disaster-training.webp",
+          "invert_in_light": false,
+          "title": "Disaster management training game visual design",
+          "url": "https://k1monfared.com/notes/freelance/disaster-training/",
+          "category": "Freelance"
         },
         {
           "name": "masoud",
-          "title": "Masoud",
+          "title": "Manzouri Immigration",
           "url": "https://k1monfared.com/masoud/",
-          "description": "",
-          "category": "Information",
-          "image": null
-        },
-        {
-          "name": "notes",
-          "title": "Notes",
-          "url": "https://k1monfared.com/notes/",
-          "description": "Probably random notes that can be shared but they shouldn't!",
-          "category": "Information",
-          "image": null
-        },
-        {
-          "name": "k1monfared.github.io",
-          "title": "Personal site",
-          "url": "https://k1monfared.com/",
-          "description": "Keivan Hassani Monfared's webpage",
-          "category": "Information",
-          "image": null
-        },
-        {
-          "name": "photoblog",
-          "title": "Photoblog",
-          "url": "https://k1monfared.com/photoblog/",
-          "description": "Photoblog",
-          "category": "Information",
-          "image": null
-        },
-        {
-          "name": "statistics",
-          "title": "Statistics",
-          "url": "https://k1monfared.com/statistics/",
-          "description": "explorations on statistical themes",
-          "category": "Information",
-          "image": null
+          "description": "Website of an immigration consultancy.",
+          "category": "Freelance",
+          "image": "shared/live-sites/masoud.webp",
+          "invert_in_light": false
         }
       ]
     }

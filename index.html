@@ -202,36 +202,37 @@
   </header>
   <main class="container">
     <h1>Notes</h1>
-    <div class="cards">
-      <a class="card" href="blog/">
-        <div class="card-title">Blog</div>
-      </a>
-      <a class="card" href="movies/">
-        <div class="card-title">Movies</div>
-      </a>
-      <a class="card" href="books/">
-        <div class="card-title">Books</div>
-      </a>
-      <a class="card" href="podcasts/">
-        <div class="card-title">Podcasts</div>
-      </a>
-      <a class="card" href="people/">
-        <div class="card-title">People</div>
-      </a>
-      <a class="card" href="places/">
-        <div class="card-title">Places</div>
-      </a>
-      <a class="card" href="products/">
-        <div class="card-title">Products</div>
-      </a>
-      <a class="card" href="shopping/">
-        <div class="card-title">Shopping</div>
-      </a>
-    </div>
+    <div class="cards" id="notes-cards"></div>
     <h2>Live sites</h2>
     <div id="live-sites"></div>
   </main>
   <script>
+    (function () {
+      var root = document.getElementById('notes-cards');
+      // The cards live in shared/notes-cards.json, which the website's
+      // notes.html reads too, so they are edited in one place.
+      fetch('shared/notes-cards.json', { cache: 'no-cache' })
+        .then(function (r) {
+          if (!r.ok) throw new Error(r.status);
+          return r.json();
+        })
+        .then(function (data) {
+          (data.cards || []).forEach(function (c) {
+            var a = document.createElement('a');
+            a.className = 'card';
+            a.href = c.url;
+            var title = document.createElement('div');
+            title.className = 'card-title';
+            title.textContent = c.title;
+            a.appendChild(title);
+            root.appendChild(a);
+          });
+        })
+        .catch(function () {
+          root.innerHTML = '<p class="sites-error">Could not load notes.</p>';
+        });
+    })();
+
     (function () {
       var root = document.getElementById('live-sites');
       if (!root) return;
